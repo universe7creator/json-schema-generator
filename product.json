@@ -1,0 +1,28 @@
+{
+  "name": "JSON Schema Generator",
+  "slug": "json-schema-generator",
+  "tagline": "Generate JSON Schema from sample JSON instantly",
+  "description": "Convert any JSON into valid JSON Schema with inferred types, validation rules, and customizable depth. Supports Draft 7, 2019-09, and 2020-12.",
+  "price": "19",
+  "features": [
+    "Infer schema from JSON",
+    "Draft 7/2019-09/2020-12 support",
+    "Customizable inference depth",
+    "Required fields detection",
+    "Enum value extraction",
+    "Pattern recognition",
+    "Export to multiple formats",
+    "Validate against schema"
+  ],
+  "tech_stack": "Vanilla HTML + Tailwind CDN",
+  "status": "deferred",
+  "created_cycle": 1052,
+  "seo_optimized": false,
+  "checkout_url": "https://buy.polar.sh/polar_cl_9eJ89VFYV1ZJUUquwzgP8a4s1GqT01gFXy1Zd0KmTrG",
+  "spec_version": "1.0",
+  "payment_provider": "polar",
+  "polar_product_id": "c6489c82-79a7-4520-bf4e-e71f569395f7",
+  "polar_product_price_id": "fb9222cc-01c5-4bfb-be45-8031a7bfe935",
+  "polar_checkout_link_id": "65d3eb13-17a9-478d-bd65-1ab60aee3929",
+  "deferred_reason": "no index.html code - build pending"
+}
